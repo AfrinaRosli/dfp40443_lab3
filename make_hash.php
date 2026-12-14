@@ -1,3 +1,2 @@
 <?php
-echo password_hash('PASSWORD_SENDIRI', PASSWORD_BCRYPT);
-?>
+echo password_hash('Admin@123', PASSWORD_BCRYPT);
